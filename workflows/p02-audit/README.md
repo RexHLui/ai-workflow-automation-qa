@@ -28,10 +28,15 @@ Local Python 3.13.5 execution on 2026-12-29: 6/6 unit tests passed (original fix
 ## Benchmark record
 | Arm | Model/effort | Time | Material misses | Incorrect findings | Manual interventions | Unverified checks |
 |---|---|---|---|---|---|---|
-| Baseline | Pending | Pending | Pending | Pending | Pending | Pending |
-| Structured | Pending | Pending | Pending | Pending | Pending | Pending |
+| Baseline | GPT-6.2 Thinking / High | 24 s | 0 | 0 | Not recorded | 1 |
+| Structured | GPT-6.2 Thinking / High | 31 s | 0 | 0 | Not recorded | 1 |
 
-No measured AI quality or time advantage has yet been established. The six tests verify the narrow rule-based component only.
+### First paired comparison (user-reported)
+Both responses correctly detected the 105% allocation and 13 pt font, recognized the compliant 16 pt font, flagged unsupported source verification, excluded unfinished slide C, treated colour as optional, withheld approval and reported no edits. Structured review separated citation presence from factual support and reported decimal-arithmetic verification; it also provided an illustrative corrected allocation. No additional material errors were detected. Reported response time increased by 7 seconds (29.2% relative to baseline).
+
+Limitations: one simple synthetic fixture; both responses referenced an additional 33-page PDF not in the specified fixture, so input isolation was not established. The timings were user-reported, not controlled end-to-end measurements. Python execution was reported by the structured response, but execution logs were not independently inspected and use of the repository script was not established. Manual intervention and setup time were not recorded. This tests the prompts, not the full integrated workflow.
+
+Decision: ordinary AI is sufficient for this simple review; retain structured checks where auditability or repeated, consequential numerical verification warrants the overhead. No general accuracy or productivity improvement has been established. The six earlier unit tests verify the narrow rule-based component only.
 
 ## Limitations
 The script assumes trusted, structured slide facts and minimum body-font values. It does not parse PPTX files, detect omitted slides, independently verify claims, or assess layouts, citations or completeness of extracted inputs. Human review must confirm applicability and source verification. A strict total of 100% is used for this fixture; tolerances must be defined for other projects. No automatic approval, paid API or external action is involved.
