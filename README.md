@@ -4,7 +4,7 @@ Independent AI-assisted learning and portfolio project | December 2026
 
 ## Overview
 
-Designed reusable AI workflows to reduce repeated prompting, inconsistent reviews and unverifiable quality claims. The project combines structured procedures, project-specific context, scheduled tasks, reusable skills and deterministic verification. Its emphasis is on selecting the simplest effective method, testing outcomes and retaining human responsibility rather than maximizing automation.
+I designed reusable AI workflows to reduce repeated prompting, inconsistent reviews and unverifiable quality claims. The project combines structured procedures, project-specific context, scheduled tasks, reusable skills and deterministic verification. Its emphasis is on selecting the simplest effective method, testing outcomes and retaining human responsibility rather than maximizing automation.
 
 This is a personal development project, not a production enterprise system or a claim of measured business savings.
 
@@ -59,6 +59,6 @@ Both trials used user-reported GPT-6.2 Thinking / High. Exact timings for the se
 
 ## Contribution and limits
 
-The project owner identified recurring problems, set requirements, refined procedures through feedback, conducted comparative chats, supplied results and reviewed changes. AI assisted implementation, documentation, testing and repository operations. The owner remains responsible for understanding and explaining the method and its limitations.
+I identified recurring problems, set requirements, refined procedures through feedback, conducted comparative chats, supplied results and reviewed changes. I used AI to assist with implementation, documentation, testing and repository operations. I remain responsible for understanding and explaining the method and its limitations.
 
 Only sanitized examples are included in the portfolio additions. Do not publish real CVs, email content, application files, competition documents, credentials or materials without permission. The audit accepts structured slide facts; it cannot prove completeness of source extraction, visual quality or the truth of market claims. Use ordinary AI when sufficient and add structured verification only when repeatability, consequence or audit evidence justifies the effort.
