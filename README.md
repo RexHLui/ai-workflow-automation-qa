@@ -47,7 +47,7 @@ No API, paid dependency, credentials or private presentation is required. The re
 | Reusable-script trial | 0 material misses | 0 material misses; reported script output independently reproduced |
 | Incorrect material findings | 0 in both trials | 0 in both trials |
 
-Both trials used user-reported GPT-6.2 Thinking / High. Exact timings for the second trial were unavailable; the user reported similar response times. Extra document context was mentioned in both runs, so strict input isolation is not established. The first trial did not establish script use. The second trial's reported output was reproduced independently with the matching script; original chat execution logs were not available. The results support repeatable objective checks, not superior general AI accuracy or speed.
+I used GPT-6.2 Thinking / High for both trials. I observed similar response times in the second trial but did not record exact timings. Extra document context was mentioned in both runs, so strict input isolation is not established. The first trial did not establish script use. The second trial's reported output was reproduced independently with the matching script; original chat execution logs were not available. The results support repeatable objective checks, not superior general AI accuracy or speed.
 
 ## Repository guide
 
@@ -57,8 +57,26 @@ Both trials used user-reported GPT-6.2 Thinking / High. Exact timings for the se
 - [Comparative evaluation and limitations](workflows/p02-audit/README.md) — detailed experimental record.
 - [Synthetic replay fixture](examples/audit-replay.json) — inputs and expected machine-readable output.
 
+## Future scope
+
+I intend to maintain this repository as a living record of my AI-enabled workflow development. The current portfolio milestone documents the methods and evidence available today; it is not the end of the project. As I encounter new business and analytical tasks, I plan to evaluate relevant technologies, refine reusable procedures and record meaningful improvements, unsuccessful experiments and remaining limitations.
+
+I will add development entries when there is a genuine change in practice or useful evidence, rather than documenting every new tool. Where practical, comparisons will use representative tasks, consistent requirements and measures of accuracy, review effort, cost and reliability. Existing satisfactory workflows will remain the default unless an alternative offers a justified benefit.
+
+### Potential broader services
+
+| Direction | Potential users and value | Initial validation |
+|---|---|---|
+| AI workflow diagnosis and adoption support | Students, professionals and small teams: identify repetitive work, underused capabilities and unnecessary complexity; recommend an appropriate workflow using existing tools. | Run a small guided pilot on a recurring task and assess whether the recommendation is useful, repeatable and independently verifiable. |
+| Reusable quality-assurance toolkit | Analysts and business teams: combine task-specific acceptance criteria, reusable procedures and deterministic checks to improve traceability. | Test a narrow, recurring check using approved synthetic or anonymized data; compare material errors, review effort and maintenance cost against the existing process. |
+| Business process improvement and automation support | Small businesses and operations teams: investigate opportunities in quotation comparison, recurring reporting and exception handling. | Observe the actual process, agree on a measurable problem and pilot a bounded solution with human approval and appropriate data permissions. |
+
+These are possible future directions, not existing products, commercial services or validated customer demand. I would start with problem discovery and small pilots before investing in a platform or additional automation. The repository is the evidence base for my methods; any external service should be developed separately once a real need is established.
+
 ## Contribution and limits
 
 I identified recurring problems, set requirements, refined procedures through feedback, conducted comparative chats, supplied results and reviewed changes. I used AI to assist with implementation, documentation, testing and repository operations. I remain responsible for understanding and explaining the method and its limitations.
+
+The career-related scope documented here is opportunity research, eligibility screening and CV quality assurance. Drafting or sending job application emails is outside the scope of this portfolio project.
 
 Only sanitized examples are included in the portfolio additions. Do not publish real CVs, email content, application files, competition documents, credentials or materials without permission. The audit accepts structured slide facts; it cannot prove completeness of source extraction, visual quality or the truth of market claims. Use ordinary AI when sufficient and add structured verification only when repeatability, consequence or audit evidence justifies the effort.

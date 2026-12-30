@@ -39,7 +39,7 @@ The following is a fictional example of the skill's source-backed decision rules
 | VBA | No verified evidence | Flag as a gap; do not claim proficiency. |
 | One-page CV | Requires rendered PDF inspection | Check actual page count; if no PDF is available, report Not verified. |
 
-Representative adapted instruction: "Tailor the CV to the role using the current master as the factual source. Map role requirements to documented experience, omit unsupported claims, preserve the approved layout, and verify all changed facts. Check the rendered page count and required text, and distinguish those checks from factual accuracy and visual quality. Do not send the application."
+Representative adapted instruction: "Tailor the CV to the role using the current master as the factual source. Map role requirements to documented experience, omit unsupported claims, preserve the approved layout, and verify all changed facts. Check the rendered page count and required text, and distinguish those checks from factual accuracy and visual quality. Limit the task to CV document preparation and verification."
 
 The earlier P08 skill specifies an optional `check_cv_pdf.py` helper for PDF page count, a detectable Profile heading and literal text. This portfolio does not distribute the original CV or claim that the helper ran on this example. A one-page document is not necessarily accurate, relevant or ATS-compatible.
 
@@ -52,7 +52,7 @@ This is a sanitized adaptation of the recurring research workflow configured dur
 - **Inputs:** approved public career pages and job-board sources; candidate eligibility and availability criteria provided privately.
 - **Process:** retrieve postings, distinguish mandatory requirements from preferences, identify missing or uncertain terms, prioritize relevant roles, retain direct source links.
 - **Output:** concise shortlist with employer, role, deadline, eligibility issues and next action.
-- **Controls:** do not treat an unverified deadline or eligibility requirement as confirmed; avoid duplicate results where accessible records allow; do not submit applications or send messages automatically.
+- **Controls:** do not treat an unverified deadline or eligibility requirement as confirmed; avoid duplicate results where accessible records allow; keep outputs limited to research and monitoring, with application correspondence and submission outside the workflow.
 - **Success criteria for a future evaluation:** accurate extracted terms, no missed mandatory disqualifiers in a known test batch, actionable links, reasonable review effort.
 
 This demonstrates scheduling and process specification rather than software engineering of a scheduler. Actual search coverage, time savings and notification reliability were not measured.
