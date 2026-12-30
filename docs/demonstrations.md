@@ -71,4 +71,4 @@ Choose ordinary AI when an isolated task is simple. Use a reusable deterministic
 4. Explain the two comparisons: equal material accuracy, reproducible script output, no proven speed or accuracy advantage.
 5. Discuss when a simple prompt, a deterministic check or an agent is appropriate and how human approval is preserved.
 
-The owner should be able to perform this walkthrough and explain the inputs, rule boundaries and trade-offs independently before representing the project as personal competency.
+Before presenting this project as evidence of my competency, I should be able to perform this walkthrough and explain the inputs, rule boundaries and trade-offs independently.
