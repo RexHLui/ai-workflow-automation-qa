@@ -2,7 +2,7 @@
 
 ## Problem and objective
 
-This is an independent learning and portfolio project developed through academic and career-related tasks in December 2026. The problem was not simply how to obtain better prompts: conventional AI use often required repeated instructions, inconsistent review and avoidable rework. The objective was to design repeatable, appropriately controlled workflows and establish what can actually be verified.
+I developed this independent learning and portfolio project through academic and career-related tasks in December 2026. My problem was not simply how to obtain better prompts: conventional AI use often required repeated instructions, inconsistent review and avoidable rework. My objective was to design repeatable, appropriately controlled workflows and establish what can actually be verified.
 
 | Observed problem in prior personal workflows | Design response |
 |---|---|
@@ -42,21 +42,21 @@ Limitations: model context and cross-chat retrieval may be incomplete. Instructi
 
 ## Learning philosophy and individual responsibility
 
-The development approach changed from broad AI-tool exploration toward practical problem formulation, selective competency and demonstrable evidence. P09 emphasizes deep independent understanding of business and analytical foundations, practical competency with workplace tools, and functional awareness of emerging technologies unless deeper implementation is justified.
+My development approach changed from broad AI-tool exploration toward practical problem formulation, selective competency and demonstrable evidence. P09 emphasizes deep independent understanding of business and analytical foundations, practical competency with workplace tools, and functional awareness of emerging technologies unless deeper implementation is justified.
 
 AI can tutor, assist implementation and perform routine checks. The learner must be able to select methods, explain assumptions, interpret outcomes, modify and troubleshoot the solution, and detect errors. Independent assessments remain separate from AI-assisted applications. No AI-generated artifact is treated as proof of independent technical mastery.
 
-In this project, the owner selected the problem, refined requirements and procedures through feedback, ran the comparative chats, supplied responses and reviewed repository changes. AI assisted writing, coding, testing, evaluation and repository operations. This is an AI-assisted project, not a claim of entirely hand-written software.
+In this project, I selected the problem, refined requirements and procedures through feedback, ran the comparative chats, supplied responses and reviewed repository changes. I used AI to assist with writing, coding, testing, evaluation and repository operations. I do not claim to have written all the software independently.
 
 ## Recurring workflows and automation
 
-Personal scheduled workflows were configured for internship monitoring, professional/industry learning materials, AI capability updates, business news and university inbox review. These are hosted scheduled tasks, not a custom-built automation engine. Configuration and run records were available in the project context; a representative sanitized specification appears in [demonstrations](demonstrations.md).
+I configured personal scheduled workflows for internship monitoring, professional/industry learning materials, AI capability updates, business news and university inbox review. These are hosted scheduled tasks, not a custom-built automation engine. Configuration and run records were available in the project context; a representative sanitized specification appears in [demonstrations](demonstrations.md).
 
 Design decisions: use a schedule for predictable recurring research, separate different objectives, identify deadlines and uncertainties, and avoid duplicate alerts. A person reviews findings before applications, messages or other external actions. Actual coverage, accuracy, time savings and delivery reliability have not been benchmarked. Account access, current data, permissions and plan limits can affect execution.
 
 ## Capability exploration and technology selection
 
-The owner explored model selection, connected tools, file and data analysis, Work/Codex, cloud browsing and computer use, scheduled tasks, agent concepts, skills, GitHub and source-grounded research. The checklist is an awareness reference, not a compulsory curriculum or certification.
+I explored model selection, connected tools, file and data analysis, Work/Codex, cloud browsing and computer use, scheduled tasks, agent concepts, skills, GitHub and source-grounded research. The checklist is an awareness reference, not a compulsory curriculum or certification.
 
 Use the simplest suitable solution: ordinary AI for one-off interpretation; deterministic formulas or scripts for stable numerical rules; agentic execution when intermediate observations genuinely determine next actions. GitHub was selected for traceable changes, not as evidence of advanced programming. Source-grounded notebook tools were explored but not adopted as a default because of overlap with the established workflow. Separate paid APIs, custom agent infrastructure and low-code platforms were not needed for the implemented pilot.
 
