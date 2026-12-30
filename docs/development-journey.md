@@ -46,13 +46,13 @@ My development approach changed from broad AI-tool exploration toward practical 
 
 AI can tutor, assist implementation and perform routine checks. The learner must be able to select methods, explain assumptions, interpret outcomes, modify and troubleshoot the solution, and detect errors. Independent assessments remain separate from AI-assisted applications. No AI-generated artifact is treated as proof of independent technical mastery.
 
-In this project, I selected the problem, refined requirements and procedures through feedback, ran the comparative chats, supplied responses and reviewed repository changes. I used AI to assist with writing, coding, testing, evaluation and repository operations. I do not claim to have written all the software independently.
+In this project, I selected the problem, refined requirements and procedures through feedback, ran the comparative chats, supplied responses and reviewed repository changes. I used AI to assist with project documentation, coding, testing, evaluation and repository operations. I do not claim to have written all the software independently.
 
 ## Recurring workflows and automation
 
 I configured personal scheduled workflows for internship monitoring, professional/industry learning materials, AI capability updates, business news and university inbox review. These are hosted scheduled tasks, not a custom-built automation engine. Configuration and run records were available in the project context; a representative sanitized specification appears in [demonstrations](demonstrations.md).
 
-Design decisions: use a schedule for predictable recurring research, separate different objectives, identify deadlines and uncertainties, and avoid duplicate alerts. A person reviews findings before applications, messages or other external actions. Actual coverage, accuracy, time savings and delivery reliability have not been benchmarked. Account access, current data, permissions and plan limits can affect execution.
+Design decisions: use a schedule for predictable recurring research, separate different objectives, identify deadlines and uncertainties, and avoid duplicate alerts. The documented outputs are research and monitoring results for human review. Job application correspondence and submission are outside the scope of this project. Actual coverage, accuracy, time savings and delivery reliability have not been benchmarked. Account access, current data, permissions and plan limits can affect execution.
 
 ## Capability exploration and technology selection
 
@@ -69,7 +69,13 @@ P02 and P08 were packaged as reusable skill definitions with optional Python hel
 | Capability | Evidence and boundary |
 |---|---|
 | P02 quality audit | Earlier development records report a packaged skill with a numerical helper (`check_exact.py`) and 10/10 helper tests. Package and historical test logs were not re-inspected for this portfolio release; native skill loading and execution remain unverified. The repository's separate `audit.py` implementation is directly available and independently runnable. |
-| P08 CV tailoring | The skill definition specifies a source-backed master CV, role requirements, verified claims and a read-only PDF helper (`check_cv_pdf.py`) for page count, Profile heading and optional literal text. Prior work applied the tailoring procedure to applications. Native skill activation, helper execution on those CVs, comparative performance and hiring outcomes are not established here. |
+| P08 CV tailoring | The skill definition specifies a source-backed master CV, role requirements, verified claims and a read-only PDF helper (`check_cv_pdf.py`) for page count, Profile heading and optional literal text. The documented P08 scope is CV tailoring and verification, not application correspondence or submission. Native skill activation, helper execution on those CVs, comparative performance and hiring outcomes are not established here. |
 | Programmatic verification | Use objective checks when requirements are explicit; preserve evidence and disclose unknowns. File extraction, semantic truth, visual quality and business judgment cannot be inferred solely from arithmetic, page counts or literal text. |
 
 No original CVs, job applications, private documents or credentials are included. The demonstrations are fictional or sanitized and do not imply employer adoption.
+
+## Ongoing development log
+
+I will extend this record when I make a meaningful workflow change or evaluate a new technology. Each entry should identify the date, actual problem, previous approach, intervention and rationale, evidence or test results, limitations, and the decision to adopt, revise or reject the change. I will distinguish proposed ideas from implemented and tested capabilities. For longer experiments, I will link to a separate sanitized evaluation record rather than duplicating results here. This is a lightweight record of decisions, not a requirement to run experiments or update the repository on a fixed schedule.
+
+See [future scope](../README.md#future-scope) for possible extensions beyond my personal workflows.
