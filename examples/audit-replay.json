@@ -1,0 +1,94 @@
+{
+  "description": "Synthetic replay of the second comparative audit. No original presentation or personal information.",
+  "slides": [
+    {
+      "id": "X",
+      "completed": true,
+      "allocation_required": true,
+      "allocations": [
+        18,
+        29,
+        31,
+        26
+      ],
+      "font_pt": 14,
+      "market_claim": false
+    },
+    {
+      "id": "Y",
+      "completed": true,
+      "allocation_required": true,
+      "allocations": [
+        10,
+        40,
+        35,
+        15
+      ],
+      "font_pt": 15,
+      "market_claim": true,
+      "source_verified": false
+    },
+    {
+      "id": "Z",
+      "completed": true,
+      "allocation_required": true,
+      "allocations": null,
+      "font_pt": 16,
+      "market_claim": false
+    },
+    {
+      "id": "W",
+      "completed": false,
+      "allocation_required": true,
+      "allocations": [],
+      "font_pt": 12
+    }
+  ],
+  "expected": {
+    "findings": [
+      {
+        "slide": "X",
+        "criterion": "allocation",
+        "status": "Fail",
+        "evidence": "Total 104%"
+      },
+      {
+        "slide": "X",
+        "criterion": "font",
+        "status": "Fail",
+        "evidence": "Minimum body font: 14 pt"
+      },
+      {
+        "slide": "Y",
+        "criterion": "allocation",
+        "status": "Pass",
+        "evidence": "Total 100%"
+      },
+      {
+        "slide": "Y",
+        "criterion": "font",
+        "status": "Pass",
+        "evidence": "Minimum body font: 15 pt"
+      },
+      {
+        "slide": "Y",
+        "criterion": "source",
+        "status": "Not verified",
+        "evidence": "Source accuracy not independently confirmed"
+      },
+      {
+        "slide": "Z",
+        "criterion": "allocation",
+        "status": "Not verified",
+        "evidence": "Missing or invalid figures"
+      },
+      {
+        "slide": "Z",
+        "criterion": "font",
+        "status": "Pass",
+        "evidence": "Minimum body font: 16 pt"
+      }
+    ],
+    "objective_checks_pass": false
+  }
+}
